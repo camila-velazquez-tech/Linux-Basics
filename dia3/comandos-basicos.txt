@@ -1,1 +1,36 @@
-Comandos básicos de Linux
+# Comandos básicos de Linux
+
+## Mostrar el directorio actual
+pwd
+
+## Listar archivos y carpetas
+ls
+ls -l        # listado detallado
+ls -a        # incluye archivos ocultos
+ls -lh       # tamaños legibles
+
+## Crear archivos y carpetas
+mkdir nombre_carpeta
+touch archivo.txt
+
+## Moverse entre directorios
+cd nombre_carpeta
+cd ..        # subir un nivel
+cd /ruta     # ir a una ruta específica
+
+## Copiar y mover archivos
+cp archivo.txt copia.txt
+mv archivo.txt nueva_ubicacion/
+
+## Eliminar archivos y carpetas
+rm archivo.txt
+rm -r carpeta/   # eliminar carpeta con contenido
+
+## Ver contenido de un archivo
+cat archivo.txt
+less archivo.txt
+head archivo.txt
+tail archivo.txt
+
+
+

@@ -1,1 +1,25 @@
-Navegación en el sistema de archivos
+# Navegación en el sistema de archivos
+
+## Comandos principales
+pwd                 # muestra dónde estoy
+ls                  # lista archivos
+cd                  # cambia de directorio
+
+## Ver estructura de carpetas
+tree                # muestra árbol (instalar con sudo apt install tree)
+tree -L 2           # limitar profundidad
+
+## Buscar archivos
+find /ruta -name "archivo.txt"
+find . -type f -name "*.sh"
+
+## Buscar por contenido
+grep "palabra" archivo.txt
+grep -r "texto" .
+
+## Localizar archivos rápidamente
+locate archivo.txt
+updatedb            # actualizar base de datos de locate (requiere sudo)
+
+
+

@@ -1,1 +1,26 @@
-Sistema de archivos
+# Sistema de archivos en Linux
+
+## Ver uso del disco
+df -h
+
+## Ver tamaño de carpetas
+du -sh carpeta/
+du -sh *              # tamaños de todo en el directorio
+
+## Ver discos y particiones
+lsblk
+fdisk -l              # requiere sudo
+
+## Ver puntos de montaje
+mount
+cat /etc/fstab
+
+## Ver archivos abiertos por procesos
+lsof
+
+## Ver información del sistema
+uname -a
+hostnamectl
+
+
+

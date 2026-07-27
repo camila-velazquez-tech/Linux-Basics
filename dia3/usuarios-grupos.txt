@@ -1,1 +1,28 @@
-Usuarios y grupos
+# Usuarios y grupos en Linux
+
+## Ver información del usuario actual
+whoami
+id
+
+## Ver grupos del sistema
+groups
+cat /etc/group
+
+## Crear usuario (requiere sudo)
+sudo adduser nuevo_usuario
+
+## Cambiar usuario a un grupo
+sudo usermod -aG grupo usuario
+
+## Cambiar contraseña
+passwd
+
+## Ver usuarios del sistema
+cat /etc/passwd
+
+## Eliminar usuario
+sudo deluser usuario
+sudo deluser --remove-home usuario
+
+
+

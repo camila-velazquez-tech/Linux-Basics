@@ -1,1 +1,28 @@
-Permisos en Linux
+# Permisos en Linux
+
+## Ver permisos
+ls -l
+
+## Tipos de permisos
+r = read (leer)
+w = write (escribir)
+x = execute (ejecutar)
+
+## Cambiar permisos
+chmod +x script.sh          # dar permiso de ejecución
+chmod 755 script.sh         # permisos estándar para scripts
+chmod 644 archivo.txt       # permisos estándar para archivos
+
+## Cambiar propietario
+sudo chown usuario archivo.txt
+
+## Cambiar grupo
+sudo chgrp grupo archivo.txt
+
+## Ejemplo práctico
+touch hola.sh
+chmod +x hola.sh
+./hola.sh
+
+
+
