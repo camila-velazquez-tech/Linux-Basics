@@ -1,14 +1,17 @@
 #!/bin/bash
 
-echo "Información del sistema"
-echo "------------------------"
-echo "Usuario actual: $(whoami)"
-echo "Fecha y hora: $(date)"
-echo "Directorio actual: $(pwd)"
-echo "Uso de disco:"
+echo "===== System Info ====="
+echo "User: $(whoami)"
+echo "Date: $(date)"
+echo "Uptime: $(uptime -p)"
+echo "Current directory: $(pwd)"
+
+echo -e "\n===== Disk usage ====="
 df -h | grep '^/dev'
-echo "Memoria RAM:"
+
+echo -e "\n===== RAM usage ====="
 free -h
-echo "Procesos activos:"
-ps aux --sort=-%cpu | head -5
+
+echo -e "\n===== Top processes ====="
+ps aux --sort=-%mem | head -n 5
 

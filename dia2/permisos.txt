@@ -1,0 +1,6 @@
+Ejercicio práctico:
+mkdir permisos-test
+touch permisos-test/archivo.txt
+chmod 600 permisos-test/archivo.txt
+chmod 755 permisos-test
+ls -l permisos-test

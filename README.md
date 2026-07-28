@@ -7,4 +7,24 @@
 - Escribí un script en Bash para ver información del sistema.
 - Subí los cambios desde mi VM Ubuntu a GitHub.
 
+## Network configuration
+- Adapter 1: NAT (internet access)
+- Adapter 2: Bridged Adapter (SSH access from host)
+
+## Tools installed
+- htop
+- neofetch
+- net-tools
+- curl
+- wget
+- tree
+
+## Useful aliases
+ll → list with details  
+gs → git status  
+gc → git commit  
+gp → git push  
+update → update system  
+sysinfo → run system info script
+
 
