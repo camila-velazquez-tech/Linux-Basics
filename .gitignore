@@ -1,0 +1,10 @@
+# Temporary files
+*.log
+*.tmp
+
+# System files
+.DS_Store
+
+# VirtualBox
+*.vdi
+*.vbox
